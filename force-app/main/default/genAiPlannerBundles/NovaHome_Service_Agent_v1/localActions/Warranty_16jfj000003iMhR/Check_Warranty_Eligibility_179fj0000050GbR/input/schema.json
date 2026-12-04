@@ -1,0 +1,14 @@
+{
+  "required" : [ "warrantyNumber" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "warrantyNumber" : {
+      "title" : "Warranty Number",
+      "description" : "The NovaHome warranty number the customer is asking about, e.g., WAR-0003",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}
